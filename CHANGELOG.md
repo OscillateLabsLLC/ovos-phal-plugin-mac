@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.6](https://github.com/OscillateLabsLLC/ovos-phal-plugin-mac/compare/v0.2.5...v0.2.6) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** require Python 3.11 and bump filelock to 4.x ([e5c4e08](https://github.com/OscillateLabsLLC/ovos-phal-plugin-mac/commit/e5c4e08e77365cfca714d82260f5b024756de6c4))
+* **deps:** require Python 3.11 and bump filelock to 4.x (CVE fixes) ([1c267ed](https://github.com/OscillateLabsLLC/ovos-phal-plugin-mac/commit/1c267ed2aa2fdd2c1c8c7f0a15d4979861390788))
+
 ## [0.2.5](https://github.com/OscillateLabsLLC/ovos-phal-plugin-mac/compare/v0.2.4...v0.2.5) (2026-11-04)
 
 
